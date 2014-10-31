@@ -44,3 +44,9 @@ For the CH-148 Cyclone:
 ```
 this setObjectTexture [0, ""cfb_skins\CH148_0.paa""]; this setObjectTexture [1, ""cfb_skins\CH148_1.paa""]; this setObjectTexture [2, ""cfb_skins\CH148_2.paa""];
 ```
+
+# Start the mission
+
+That's it. You should be able to start the mission and see the skins applied to the vehicles.
+
+Note: If your mission uses a custom respawn script for the vehicles that you will have to do additional work to make sure the new skins are applied after the vehicle is re-created. It is recommended to use the `setObjectTextureGlobal` command for this since it will work with JIP players and only needs to be done on the server. You should contact whoever set up the mission for help.
