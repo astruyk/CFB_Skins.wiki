@@ -1,4 +1,4 @@
-The skins for the vehicles can be used in your maps without requiring the actual mod to be installed. Follow the instructions below for details.
+The skins for the vehicles can be used in your maps without requiring the actual mod to be installed. This lets you use the skins in missions on public servers without needing clients to download anything ahead of time.
 
 # Grab the source textures and put them in your mission folder
 
