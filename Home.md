@@ -1,5 +1,4 @@
-# About
-CFB Skins is a mod that reskins some of the base arma units and weapons to add a flavour of the Canadian Armed Forces.
+CFB Skins is a mod that reskins some of the base arma units and weapons to add a flavour of the Canadian Armed Forces. An attempt has been made to keep the skins as authentic as possible and the equipment chosen in an attempt to match as closely as possible (within the confines of the existing ARMA equipment) weapons and vehicles that are in use with contemporary forces.
 
 # Download
 
