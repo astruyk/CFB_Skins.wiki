@@ -25,9 +25,11 @@ So, for example if you were reskinning the Mohawk to use the Cyclone skin you wo
 Simply drop down the vehicle that the skin is to be applied to in the editor.
 
 The vehicles are:
-* CH148 Cyclone -> AAF Mohawk
-* CH146 Griffon -> AAF Hellcat
+* CH148 Cyclone place an AAF Mohawk
+* CH146 Griffon place an AAF Hellcat
   * You can place the armed or unarmed version as desired, the same skin works with both.
+
+Note: It is recommended to place EMPTY vehicles and add crew later if necessary - that way you don't accidentally end up creating enemy units on the field. If you use the mod version then you don't have to worry about this since they're automatically set to be on the Blufor side.
 
 # Assign the texture to the object
 
