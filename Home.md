@@ -13,7 +13,7 @@ Old versions are archived in the [releases](https://github.com/astruyk/CFB_Skins
 
 # Changelog
 
-See this file for change details.
+See [[Changelog]] page for details.
 
 # Licensing
 
