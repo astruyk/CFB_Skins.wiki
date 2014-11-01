@@ -5,7 +5,7 @@ CFB Skins is a mod that reskins some of the base arma units and weapons to add a
 # Download
 
 The latest version of CFB_Skins is available here:
-* ![Download V.1.0.0](https://github.com/astruyk/CFB_Skins/raw/master/releases/%40CFB_Skins.zip)
+* [Download V.1.0.0](https://github.com/astruyk/CFB_Skins/raw/master/releases/%40CFB_Skins.zip)
 
 Old versions are archived in the releases folder.
 
