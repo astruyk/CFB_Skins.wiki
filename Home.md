@@ -4,7 +4,7 @@ CFB Skins is a mod that reskins some of the base arma units and weapons to add a
 
 [![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
 
-[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_Comparison.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_Comparison.png)
+[![Factions](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_Comparison.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_Comparison.png)
 
 # Download
 
@@ -19,21 +19,19 @@ See the [Readme file](https://github.com/astruyk/CFB_Skins/blob/master/bin/%40CF
 
 # Units In Action (V.2.0.0)
 
-[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
+[![JTF2 Grenade Launch](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_JTF2_Grenade.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_JTF2_Grenade.png)
+
+[![JTF2 LZ](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_JTF2_Landing.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_JTF2_Landing.png)
+
+[![CH-146 Griffons](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_RCAF_Griffons.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_RCAF_Griffons.png)
 
 [![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
 
-[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
+[![CADPAT TW Troops Advancing](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_TW_Advance.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_TW_Advance.png)
 
-[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
+[![CADPAT TW Troops](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_TW_Ready.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_TW_Ready.png)
 
-[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
-
-[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
-
-[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
-
-[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
+[![V.1.0.0 VS V.2.0.0](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/Version_2_0_0_Comparison.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/Version_2_0_0_Comparison.png)
 
 # Licensing
 
