@@ -25,8 +25,6 @@ See the [Readme file](https://github.com/astruyk/CFB_Skins/blob/master/bin/%40CF
 
 [![CH-146 Griffons](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_RCAF_Griffons.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_RCAF_Griffons.png)
 
-[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
-
 [![CADPAT TW Troops Advancing](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_TW_Advance.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_TW_Advance.png)
 
 [![CADPAT TW Troops](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_TW_Ready.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_TW_Ready.png)
