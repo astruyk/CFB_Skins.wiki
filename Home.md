@@ -4,6 +4,8 @@ CFB Skins is a mod that reskins some of the base arma units and weapons to add a
 
 [![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
 
+[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_Comparison.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_Comparison.png)
+
 # Download
 
 The latest version of CFB_Skins is available here:
@@ -14,6 +16,24 @@ Old versions are archived in the [releases](https://github.com/astruyk/CFB_Skins
 # Changelog
 
 See the [Readme file](https://github.com/astruyk/CFB_Skins/blob/master/bin/%40CFB_Skins/readme.txt) for details.
+
+# Units In Action (V.2.0.0)
+
+[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
+
+[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
+
+[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
+
+[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
+
+[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
+
+[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
+
+[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
+
+[![Crowd Shot](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)](https://raw.githubusercontent.com/astruyk/CFB_Skins/master/wiki/2_0_0_All.png)
 
 # Licensing
 
