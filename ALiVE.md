@@ -1,4 +1,4 @@
-The following factions are defined and supported in ALiVE as of 2.5.0:
+The following factions are defined and supported in ALiVE as of 3.0.0:
 * Blufor
   * `CFB_CAF_TW` - Canadian Armed Forces (Temperate Woodland)
   * `CFB_CAF_AR` - Canadian Armed Forces (Arid)
